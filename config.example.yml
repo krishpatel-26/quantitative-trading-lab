@@ -1,0 +1,9 @@
+initial_cash: 1000000
+commission_bps: 1.0
+spread_bps: 2.0
+max_participation: 0.10
+risk:
+  target_volatility: 0.15
+  max_gross_exposure: 1.5
+  max_positions: 8
+  drawdown_stop: 0.20
